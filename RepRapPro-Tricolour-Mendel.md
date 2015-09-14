@@ -36,6 +36,6 @@ If you can't see clearly from the pictures, they can be enlarged by clicking on 
 ### Get Support
 If you find you need help or advice with assembling, commissioning or using your RepRapPro Mendel 3d printer, you can use the following channels:
 
-*[Our Forum](http://www.emakershop.com/forum?vasthtmlaction=vforum&g=7.0). This sub-forum deals with the RepRapPro Mendel. Other sub-forums on the site deal with other eMaker and RepRapPro models.
+* [Our Forum](http://www.emakershop.com/forum?vasthtmlaction=vforum&g=7.0). This sub-forum deals with the RepRapPro Mendel. Other sub-forums on the site deal with other eMaker and RepRapPro models.
 
-*[RepRapPro/eMaker channel on freenode irc](http://irc.netsplit.de/channels/?net=freenode&chat=emaker)
+* [RepRapPro/eMaker channel on freenode irc](http://irc.netsplit.de/channels/?net=freenode&chat=emaker)
